@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f510ce7082d2c5581b1bb42d0cf1a68f",
+    "content-hash": "807529db211bf91d17a2b60162ddff6f",
     "packages": [
         {
             "name": "schleuse/dindent",
-            "version": "3.0.0",
+            "version": "v3.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Schleuse/dindent.git",
-                "reference": "5859686cde88669ac80a708b21ac2251465658ab"
+                "reference": "fef3d2b5c60a1a5564fc5c17815fbaa394a298ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Schleuse/dindent/zipball/5859686cde88669ac80a708b21ac2251465658ab",
-                "reference": "5859686cde88669ac80a708b21ac2251465658ab",
+                "url": "https://api.github.com/repos/Schleuse/dindent/zipball/fef3d2b5c60a1a5564fc5c17815fbaa394a298ef",
+                "reference": "fef3d2b5c60a1a5564fc5c17815fbaa394a298ef",
                 "shasum": ""
             },
             "require": {
@@ -62,10 +62,10 @@
                 "indent"
             ],
             "support": {
-                "source": "https://github.com/Schleuse/dindent/tree/v3.0.0"
+                "source": "https://github.com/Schleuse/dindent/tree/v3.2.1"
             },
-            "time": "2026-03-11T20:58:46+00:00",
-            "published-time": "2026-03-11T20:59:54+00:00"
+            "time": "2026-11-30T15:05:07+00:00",
+            "published-time": "2026-11-30T15:05:12+00:00"
         }
     ],
     "packages-dev": [],

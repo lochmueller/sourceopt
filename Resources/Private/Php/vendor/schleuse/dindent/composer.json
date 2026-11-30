@@ -1,6 +1,5 @@
 {
 	"name": "schleuse/dindent",
-	"version": "3.0.0",
 	"description": "Fork of gajus/dindent with various fixes from the community",
 	"keywords": ["HTML", "indent", "format"],
 	"homepage": "https://github.com/schleuse/dindent",

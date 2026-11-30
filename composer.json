@@ -7,7 +7,7 @@
 	"require": {
 		"php": "^8.2",
 		"typo3/cms-core": "^13.4||^14.3",
-		"schleuse/dindent": "^3.0"
+		"schleuse/dindent": "^3.2"
 	},
 	"autoload": {
 		"psr-4": {

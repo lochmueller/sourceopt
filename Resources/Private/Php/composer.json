@@ -4,7 +4,7 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": "^8.2",
-		"schleuse/dindent": "^3.0"
+		"schleuse/dindent": "^3.2"
 	},
 	"config": {
 		"optimize-autoloader": true,

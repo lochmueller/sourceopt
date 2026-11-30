@@ -2,17 +2,17 @@
     "packages": [
         {
             "name": "schleuse/dindent",
-            "version": "3.0.0",
-            "version_normalized": "3.0.0.0",
+            "version": "v3.2.1",
+            "version_normalized": "3.2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Schleuse/dindent.git",
-                "reference": "5859686cde88669ac80a708b21ac2251465658ab"
+                "reference": "fef3d2b5c60a1a5564fc5c17815fbaa394a298ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Schleuse/dindent/zipball/5859686cde88669ac80a708b21ac2251465658ab",
-                "reference": "5859686cde88669ac80a708b21ac2251465658ab",
+                "url": "https://api.github.com/repos/Schleuse/dindent/zipball/fef3d2b5c60a1a5564fc5c17815fbaa394a298ef",
+                "reference": "fef3d2b5c60a1a5564fc5c17815fbaa394a298ef",
                 "shasum": ""
             },
             "require": {
@@ -29,8 +29,8 @@
                 "phpstan/phpstan": "^2.1",
                 "phpunit/phpunit": "^11.0"
             },
-            "time": "2026-03-11T20:58:46+00:00",
-            "published-time": "2026-03-11T20:59:54+00:00",
+            "time": "2026-11-30T15:05:07+00:00",
+            "published-time": "2026-11-30T15:05:12+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -60,11 +60,11 @@
                 "indent"
             ],
             "support": {
-                "source": "https://github.com/Schleuse/dindent/tree/v3.0.0"
+                "source": "https://github.com/Schleuse/dindent/tree/v3.2.1"
             },
             "install-path": "../schleuse/dindent"
         }
     ],
-    "dev": false,
+    "dev": true,
     "dev-package-names": []
 }
